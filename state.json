@@ -1,6 +1,13 @@
 {
- "offset": 0,
- "chats": {},
+ "offset": 73016656,
+ "chats": {
+  "338622956": {
+   "freq": "settimanale",
+   "active": true,
+   "watch": null,
+   "last_sent": "2026-11-24"
+  }
+ },
  "listings": {
   "2026-09-08": {
    "url": "https://www.ba.camcom.it/articoli/allegato/2026/09/mer-olio-08.09.2026.pdf",
