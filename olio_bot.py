@@ -121,6 +121,7 @@ def parse_text(text: str) -> dict:
         # righe tipo "acidità max 0,4% 3,70 4,20" sotto un titolo: aggiungo il titolo
         if context and (label[0].islower() or label.lower().startswith(("acidit", "-", "da ", "fino"))):
             label = f"{context} – {label}"
+        label = fix_label(label)
         a = to_float(m.group("a"))
         b = to_float(m.group("b")) if m.groupdict().get("b") else a
         base, n = label, 2
@@ -129,6 +130,15 @@ def parse_text(text: str) -> dict:
             n += 1
         rows[label] = {"min": a, "max": b, "unit": unit}
     return rows
+
+
+SEMI = re.compile(r"^.*?– (di (?:arachide|soia|girasole|mais|semi vari).*)$", re.I)
+
+
+def fix_label(label: str) -> str:
+    """Gli oli di semi finiscono sotto il titolo sbagliato: li rinomino."""
+    m = SEMI.match(label)
+    return f"Olio di semi – {m.group(1)}" if m else label
 
 
 def pdf_to_text(data: bytes) -> str:
