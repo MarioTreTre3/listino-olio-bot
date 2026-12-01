@@ -225,7 +225,8 @@ def update_listings(state: dict, force: bool = False) -> list[str]:
 # --------------------------------------------------------------------------
 
 def tg(method: str, **params):
-    r = requests.post(f"https://api.telegram.org/bot{TOKEN}/{method}", json=params, timeout=30)
+    wait = params.get("timeout", 0) + 30
+    r = requests.post(f"https://api.telegram.org/bot{TOKEN}/{method}", json=params, timeout=wait)
     data = r.json()
     if not data.get("ok"):
         print(f"Telegram {method} errore: {data}")
@@ -381,8 +382,19 @@ def voci_text(state: dict, chat: dict) -> str:
 # Comandi
 # --------------------------------------------------------------------------
 
-def handle_updates(state: dict) -> None:
-    data = tg("getUpdates", offset=state.get("offset", 0), timeout=0)
+def handle_updates(state: dict, wait: int = 0) -> None:
+    data = tg("getUpdates", offset=state.get("offset", 0), timeout=wait)
+    if wait:  # modalità sempre accesa: niente log a ogni giro
+        for upd in data.get("result", []):
+            state["offset"] = upd["update_id"] + 1
+            msg = upd.get("message") or upd.get("edited_message")
+            if msg and "text" in msg:
+                cid = str(msg["chat"]["id"])
+                if ALLOWED and cid not in ALLOWED:
+                    send(cid, f"Bot privato. Il tuo chat_id è <code>{cid}</code>.")
+                else:
+                    handle_command(state, cid, msg["text"].strip())
+        return
     print(f"Messaggi ricevuti: {len(data.get('result', []))} (ok={data.get('ok')})")
     if not data.get("result"):
         wh = tg("getWebhookInfo").get("result", {})
@@ -403,9 +415,9 @@ def handle_command(state: dict, cid: str, text: str) -> None:
     cmd, _, arg = text.partition(" ")
     cmd = cmd.split("@")[0].lower()
     chats = state["chats"]
-    chat = chats.setdefault(cid, {"freq": "settimanale", "active": True,
-                                  "watch": None, "last_sent": None})
     latest = max(state["listings"]) if state["listings"] else None
+    chat = chats.setdefault(cid, {"freq": "settimanale", "active": True,
+                                  "watch": None, "last_sent": latest})
 
     if cmd in ("/start", "/aiuto", "/help"):
         chat["active"] = True
@@ -475,10 +487,33 @@ def notify(state: dict) -> None:
 
 # --------------------------------------------------------------------------
 
+def daemon() -> None:
+    """Ciclo infinito: risposte immediate ai comandi, controllo listino ogni 2 ore."""
+    import time
+    me = tg("getMe").get("result", {})
+    print(f"Bot @{me.get('username')} avviato in modalità sempre accesa", flush=True)
+    tg("deleteWebhook")
+    state = load_state()
+    while True:
+        try:
+            new = update_listings(state)
+            if new:
+                print(f"Nuovi listini: {new}", flush=True)
+            handle_updates(state, wait=50)   # attende fino a 50 s un messaggio
+            notify(state)
+            save_state(state)
+        except Exception as e:
+            print(f"Errore: {e}", flush=True)
+            time.sleep(15)
+
+# --------------------------------------------------------------------------
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--test-pdf", help="mostra le voci lette da un PDF locale")
     ap.add_argument("--force", action="store_true", help="cerca subito nuovi listini")
+    ap.add_argument("--daemon", action="store_true",
+                    help="resta sempre acceso e risponde subito ai comandi (per un server)")
     args = ap.parse_args()
 
     if args.test_pdf:
@@ -490,6 +525,8 @@ def main() -> None:
 
     if not TOKEN:
         sys.exit("Manca la variabile TELEGRAM_TOKEN")
+    if args.daemon:
+        return daemon()
     state = load_state()
     me = tg("getMe").get("result", {})
     print(f"Bot: @{me.get('username')}")
