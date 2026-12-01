@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Installa il bot del listino olio su un server Ubuntu/Debian sempre acceso.
-# Uso:  curl -fsSL https://raw.githubusercontent.com/MarioTreTre3/listino-olio-bot/main/server/install.sh | sudo bash
+# Uso:  [TELEGRAM_TOKEN=...] curl -fsSL https://raw.githubusercontent.com/MarioTreTre3/listino-olio-bot/main/server/install.sh | sudo bash
 set -euo pipefail
 
 REPO="https://github.com/MarioTreTre3/listino-olio-bot.git"
@@ -24,7 +24,10 @@ mkdir -p "$DATA"
 [ -f "$DATA/state.json" ] || { [ -f "$APP/state.json" ] && cp "$APP/state.json" "$DATA/state.json"; } || true
 chown -R olio-bot:olio-bot "$DATA"
 
-if [ ! -s "$ENV" ]; then
+if [ -n "${TELEGRAM_TOKEN:-}" ]; then
+  printf 'TELEGRAM_TOKEN=%s\n' "$TELEGRAM_TOKEN" > "$ENV"
+  chmod 600 "$ENV"
+elif [ ! -s "$ENV" ]; then
   echo
   read -r -s -p "Incolla il token del bot Telegram (non si vedrà) e premi Invio: " TOKEN < /dev/tty
   echo
