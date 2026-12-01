@@ -2,8 +2,8 @@ name: Bot listino olio
 
 on:
   schedule:
-    # ogni 30 minuti dalle 7 alle 23 circa (orari UTC)
-    - cron: "*/30 6-22 * * *"
+    # ogni 30 minuti (al minuto 7 e 37) dalle 7 alle 23 circa, orari UTC
+    - cron: "7,37 6-22 * * *"
   workflow_dispatch: {}
 
 permissions:
