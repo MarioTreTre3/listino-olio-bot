@@ -1,0 +1,1927 @@
+{
+ "offset": 0,
+ "chats": {},
+ "listings": {
+  "2026-09-08": {
+   "url": "https://www.ba.camcom.it/articoli/allegato/2026/09/mer-olio-08.09.2026.pdf",
+   "rows": {
+    "Extra Vergine acidità max 0,4% (*)": {
+     "min": 4.4,
+     "max": 4.9,
+     "unit": "€/kg"
+    },
+    "Extra Vergine acidità max 0,8% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine tracciato ISO22005 acidità max 0,4% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Biologico": {
+     "min": 5.2,
+     "max": 5.6,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Dop Terra di Bari": {
+     "min": 5.2,
+     "max": 5.3,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Igp": {
+     "min": 5.2,
+     "max": 5.3,
+     "unit": "€/kg"
+    },
+    "Vergine acidità max 2% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Lampante acidità base 3% max 5 % (*)": {
+     "min": 2.85,
+     "max": 2.85,
+     "unit": "€/kg"
+    },
+    "Raffinato acidità max 0,3% (*)": {
+     "min": 3.3,
+     "max": 3.3,
+     "unit": "€/kg"
+    },
+    "OLIO DI SANSA DI OLIVA raffinato acidità fino a 0,3%": {
+     "min": 2.0,
+     "max": 2.0,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 3% max 5%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 5% max 10%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 10% max 15%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 15% max 20%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 20% max 25%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 25% max 30%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 30% max 35%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 35% max 40%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 40% max 45%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da lampante": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da esanolio": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da semi": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "SANSE VERGINI da impianti continui": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Arachide": {
+     "min": 1.8,
+     "max": 1.8,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Soia (*)": {
+     "min": 1.38,
+     "max": 1.38,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Girasole": {
+     "min": 1.46,
+     "max": 1.46,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Mais (*)": {
+     "min": 1.5,
+     "max": 1.5,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Semi vari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Varietà OGLIAROLA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Varietà CORATINA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Altre varietà": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    }
+   }
+  },
+  "2026-09-15": {
+   "url": "https://www.ba.camcom.it/articoli/allegato/2026/09/mer-olio-15.09.2026.pdf",
+   "rows": {
+    "Extra Vergine acidità max 0,4% (*)": {
+     "min": 4.4,
+     "max": 4.9,
+     "unit": "€/kg"
+    },
+    "Extra Vergine acidità max 0,8% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine tracciato ISO22005 acidità max 0,4% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Biologico": {
+     "min": 5.2,
+     "max": 5.6,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Dop Terra di Bari": {
+     "min": 5.2,
+     "max": 5.3,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Igp": {
+     "min": 5.2,
+     "max": 5.3,
+     "unit": "€/kg"
+    },
+    "Vergine acidità max 2% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Lampante acidità base 3% max 5 % (*)": {
+     "min": 2.9,
+     "max": 2.9,
+     "unit": "€/kg"
+    },
+    "Raffinato acidità max 0,3% (*)": {
+     "min": 3.35,
+     "max": 3.35,
+     "unit": "€/kg"
+    },
+    "OLIO DI SANSA DI OLIVA raffinato acidità fino a 0,3%": {
+     "min": 2.0,
+     "max": 2.0,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 3% max 5%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 5% max 10%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 10% max 15%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 15% max 20%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 20% max 25%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 25% max 30%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 30% max 35%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 35% max 40%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 40% max 45%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da lampante": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da esanolio": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da semi": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "SANSE VERGINI da impianti continui": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Arachide": {
+     "min": 1.8,
+     "max": 1.8,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Soia (*)": {
+     "min": 1.45,
+     "max": 1.45,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Girasole": {
+     "min": 1.47,
+     "max": 1.47,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Mais (*)": {
+     "min": 1.55,
+     "max": 1.55,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Semi vari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Varietà OGLIAROLA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Varietà CORATINA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Altre varietà": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    }
+   }
+  },
+  "2026-09-22": {
+   "url": "https://www.ba.camcom.it/articoli/allegato/2026/09/mer-olio-22.09.2026.pdf",
+   "rows": {
+    "Extra Vergine acidità max 0,4% (*)": {
+     "min": 4.4,
+     "max": 4.9,
+     "unit": "€/kg"
+    },
+    "Extra Vergine acidità max 0,8% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine tracciato ISO22005 acidità max 0,4% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Biologico": {
+     "min": 5.2,
+     "max": 5.6,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Dop Terra di Bari": {
+     "min": 5.2,
+     "max": 5.3,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Igp": {
+     "min": 5.2,
+     "max": 5.3,
+     "unit": "€/kg"
+    },
+    "Vergine acidità max 2% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Lampante acidità base 3% max 5 % (*)": {
+     "min": 2.9,
+     "max": 2.9,
+     "unit": "€/kg"
+    },
+    "Raffinato acidità max 0,3% (*)": {
+     "min": 3.35,
+     "max": 3.35,
+     "unit": "€/kg"
+    },
+    "OLIO DI SANSA DI OLIVA raffinato acidità fino a 0,3%": {
+     "min": 2.0,
+     "max": 2.0,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 3% max 5%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 5% max 10%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 10% max 15%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 15% max 20%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 20% max 25%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 25% max 30%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 30% max 35%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 35% max 40%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 40% max 45%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da lampante": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da esanolio": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da semi": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "SANSE VERGINI da impianti continui": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Arachide": {
+     "min": 1.8,
+     "max": 1.8,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Soia (*)": {
+     "min": 1.45,
+     "max": 1.45,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Girasole": {
+     "min": 1.47,
+     "max": 1.47,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Mais (*)": {
+     "min": 1.55,
+     "max": 1.55,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Semi vari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Varietà OGLIAROLA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Varietà CORATINA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Altre varietà": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    }
+   }
+  },
+  "2026-09-29": {
+   "url": "https://www.ba.camcom.it/articoli/allegato/2026/09/mer-olio-29.09.2026.pdf",
+   "rows": {
+    "Extra Vergine acidità max 0,4% (*)": {
+     "min": 4.2,
+     "max": 4.7,
+     "unit": "€/kg"
+    },
+    "Extra Vergine acidità max 0,8% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine tracciato ISO22005 acidità max 0,4% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Biologico": {
+     "min": 5.0,
+     "max": 5.5,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Dop Terra di Bari": {
+     "min": 5.0,
+     "max": 5.1,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Igp": {
+     "min": 5.0,
+     "max": 5.1,
+     "unit": "€/kg"
+    },
+    "Vergine acidità max 2% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Lampante acidità base 3% max 5 % (*)": {
+     "min": 2.83,
+     "max": 2.83,
+     "unit": "€/kg"
+    },
+    "Raffinato acidità max 0,3% (*)": {
+     "min": 3.33,
+     "max": 3.33,
+     "unit": "€/kg"
+    },
+    "OLIO DI SANSA DI OLIVA raffinato acidità fino a 0,3%": {
+     "min": 2.0,
+     "max": 2.0,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 3% max 5%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 5% max 10%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 10% max 15%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 15% max 20%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 20% max 25%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 25% max 30%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 30% max 35%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 35% max 40%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 40% max 45%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da lampante": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da esanolio": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da semi": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "SANSE VERGINI da impianti continui": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Arachide": {
+     "min": 1.8,
+     "max": 1.8,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Soia (*)": {
+     "min": 1.45,
+     "max": 1.45,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Girasole": {
+     "min": 1.48,
+     "max": 1.48,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Mais (*)": {
+     "min": 1.55,
+     "max": 1.55,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Semi vari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Varietà OGLIAROLA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Varietà CORATINA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Altre varietà": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    }
+   }
+  },
+  "2026-10-06": {
+   "url": "https://www.ba.camcom.it/articoli/allegato/2026/10/mer-olio-06.10.2026.pdf",
+   "rows": {
+    "Extra Vergine acidità max 0,4% (*)": {
+     "min": 4.2,
+     "max": 4.7,
+     "unit": "€/kg"
+    },
+    "Extra Vergine acidità max 0,8% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine tracciato ISO22005 acidità max 0,4% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Biologico": {
+     "min": 5.0,
+     "max": 5.5,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Dop Terra di Bari": {
+     "min": 5.0,
+     "max": 5.1,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Igp": {
+     "min": 5.0,
+     "max": 5.1,
+     "unit": "€/kg"
+    },
+    "Vergine acidità max 2% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Lampante acidità base 3% max 5 % (*)": {
+     "min": 2.73,
+     "max": 2.73,
+     "unit": "€/kg"
+    },
+    "Raffinato acidità max 0,3% (*)": {
+     "min": 3.25,
+     "max": 3.25,
+     "unit": "€/kg"
+    },
+    "OLIO DI SANSA DI OLIVA raffinato acidità fino a 0,3%": {
+     "min": 2.0,
+     "max": 2.0,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 3% max 5%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 5% max 10%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 10% max 15%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 15% max 20%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 20% max 25%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 25% max 30%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 30% max 35%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 35% max 40%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 40% max 45%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da lampante": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da esanolio": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da semi": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "SANSE VERGINI da impianti continui": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Arachide": {
+     "min": 1.8,
+     "max": 1.8,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Soia (*)": {
+     "min": 1.45,
+     "max": 1.45,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Girasole": {
+     "min": 1.48,
+     "max": 1.48,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Mais (*)": {
+     "min": 1.55,
+     "max": 1.55,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Semi vari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Varietà OGLIAROLA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Varietà CORATINA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Altre varietà": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    }
+   }
+  },
+  "2026-10-13": {
+   "url": "https://www.ba.camcom.it/articoli/allegato/2026/10/mer-olio-13.10.2026.pdf",
+   "rows": {
+    "Extra Vergine acidità max 0,4% (*)": {
+     "min": 4.2,
+     "max": 4.7,
+     "unit": "€/kg"
+    },
+    "Extra Vergine acidità max 0,8% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine tracciato ISO22005 acidità max 0,4% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Biologico": {
+     "min": 5.0,
+     "max": 5.5,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Dop Terra di Bari": {
+     "min": 5.0,
+     "max": 5.1,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Igp": {
+     "min": 5.0,
+     "max": 5.1,
+     "unit": "€/kg"
+    },
+    "Vergine acidità max 2% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Lampante acidità base 3% max 5 % (*)": {
+     "min": 2.7,
+     "max": 2.7,
+     "unit": "€/kg"
+    },
+    "Raffinato acidità max 0,3% (*)": {
+     "min": 3.2,
+     "max": 3.2,
+     "unit": "€/kg"
+    },
+    "OLIO DI SANSA DI OLIVA raffinato acidità fino a 0,3%": {
+     "min": 2.0,
+     "max": 2.0,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 3% max 5%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 5% max 10%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 10% max 15%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 15% max 20%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 20% max 25%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 25% max 30%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 30% max 35%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 35% max 40%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 40% max 45%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da lampante": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da esanolio": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da semi": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "SANSE VERGINI da impianti continui": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Arachide": {
+     "min": 1.83,
+     "max": 1.83,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Soia (*)": {
+     "min": 1.45,
+     "max": 1.45,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Girasole": {
+     "min": 1.48,
+     "max": 1.48,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Mais (*)": {
+     "min": 1.55,
+     "max": 1.55,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Semi vari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Varietà OGLIAROLA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Varietà CORATINA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Altre varietà": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    }
+   }
+  },
+  "2026-10-20": {
+   "url": "https://www.ba.camcom.it/articoli/allegato/2026/10/mer-olio-20.10.2026.pdf",
+   "rows": {
+    "Extra Vergine acidità max 0,4% (*)": {
+     "min": 4.0,
+     "max": 4.5,
+     "unit": "€/kg"
+    },
+    "Extra Vergine acidità max 0,8% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine tracciato ISO22005 acidità max 0,4% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Biologico": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Dop Terra di Bari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Igp": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Vergine acidità max 2% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Lampante acidità base 3% max 5 % (*)": {
+     "min": 2.7,
+     "max": 2.7,
+     "unit": "€/kg"
+    },
+    "Raffinato acidità max 0,3% (*)": {
+     "min": 3.2,
+     "max": 3.2,
+     "unit": "€/kg"
+    },
+    "OLIO DI SANSA DI OLIVA raffinato acidità fino a 0,3%": {
+     "min": 2.0,
+     "max": 2.0,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 3% max 5%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 5% max 10%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 10% max 15%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 15% max 20%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 20% max 25%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 25% max 30%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 30% max 35%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 35% max 40%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 40% max 45%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da lampante": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da esanolio": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da semi": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "SANSE VERGINI da impianti continui": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Arachide": {
+     "min": 1.83,
+     "max": 1.83,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Soia (*)": {
+     "min": 1.45,
+     "max": 1.45,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Girasole": {
+     "min": 1.48,
+     "max": 1.48,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Mais (*)": {
+     "min": 1.55,
+     "max": 1.55,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Semi vari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Varietà OGLIAROLA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Varietà CORATINA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Altre varietà": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    }
+   }
+  },
+  "2026-10-27": {
+   "url": "https://www.ba.camcom.it/articoli/allegato/2026/10/mer-olio-27.10.2026.pdf",
+   "rows": {
+    "Extra Vergine acidità max 0,4% (*)": {
+     "min": 4.0,
+     "max": 4.5,
+     "unit": "€/kg"
+    },
+    "Extra Vergine acidità max 0,8% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine tracciato ISO22005 acidità max 0,4% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Biologico": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Dop Terra di Bari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Igp": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Vergine acidità max 2% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Lampante acidità base 3% max 5 % (*)": {
+     "min": 2.7,
+     "max": 2.7,
+     "unit": "€/kg"
+    },
+    "Raffinato acidità max 0,3% (*)": {
+     "min": 3.2,
+     "max": 3.2,
+     "unit": "€/kg"
+    },
+    "OLIO DI SANSA DI OLIVA raffinato acidità fino a 0,3%": {
+     "min": 2.0,
+     "max": 2.0,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 3% max 5%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 5% max 10%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 10% max 15%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 15% max 20%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 20% max 25%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 25% max 30%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 30% max 35%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 35% max 40%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 40% max 45%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da lampante": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da esanolio": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da semi": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "SANSE VERGINI da impianti continui": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Arachide": {
+     "min": 1.83,
+     "max": 1.83,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Soia (*)": {
+     "min": 1.45,
+     "max": 1.45,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Girasole": {
+     "min": 1.48,
+     "max": 1.48,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Mais (*)": {
+     "min": 1.55,
+     "max": 1.55,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Semi vari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Varietà OGLIAROLA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Varietà CORATINA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Altre varietà": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    }
+   }
+  },
+  "2026-11-03": {
+   "url": "https://www.ba.camcom.it/articoli/allegato/2026/11/mer-olio-03.11.2026.pdf",
+   "rows": {
+    "Extra Vergine acidità max 0,4% (*)": {
+     "min": 5.0,
+     "max": 5.25,
+     "unit": "€/kg"
+    },
+    "Extra Vergine acidità max 0,8% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine tracciato ISO22005 acidità max 0,4% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Biologico": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Dop Terra di Bari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Igp": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Vergine acidità max 2% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Lampante acidità base 3% max 5 % (*)": {
+     "min": 2.6,
+     "max": 2.6,
+     "unit": "€/kg"
+    },
+    "Raffinato acidità max 0,3% (*)": {
+     "min": 3.15,
+     "max": 3.15,
+     "unit": "€/kg"
+    },
+    "OLIO DI SANSA DI OLIVA raffinato acidità fino a 0,3%": {
+     "min": 1.95,
+     "max": 1.95,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 3% max 5%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 5% max 10%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 10% max 15%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 15% max 20%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 20% max 25%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 25% max 30%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 30% max 35%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 35% max 40%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 40% max 45%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da lampante": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da esanolio": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da semi": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "SANSE VERGINI da impianti continui": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Arachide": {
+     "min": 1.83,
+     "max": 1.83,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Soia (*)": {
+     "min": 1.45,
+     "max": 1.45,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Girasole": {
+     "min": 1.48,
+     "max": 1.48,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Mais (*)": {
+     "min": 1.55,
+     "max": 1.55,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Semi vari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Varietà OGLIAROLA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Varietà CORATINA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Altre varietà": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    }
+   }
+  },
+  "2026-11-10": {
+   "url": "https://www.ba.camcom.it/articoli/allegato/2026/11/mer-olio-10.11.2026.pdf",
+   "rows": {
+    "Extra Vergine acidità max 0,4% (*)": {
+     "min": 5.0,
+     "max": 5.25,
+     "unit": "€/kg"
+    },
+    "Extra Vergine acidità max 0,8% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine tracciato ISO22005 acidità max 0,4% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Biologico": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Dop Terra di Bari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Igp": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Vergine acidità max 2% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Lampante acidità base 3% max 5 % (*)": {
+     "min": 2.5,
+     "max": 2.5,
+     "unit": "€/kg"
+    },
+    "Raffinato acidità max 0,3% (*)": {
+     "min": 3.1,
+     "max": 3.1,
+     "unit": "€/kg"
+    },
+    "OLIO DI SANSA DI OLIVA raffinato acidità fino a 0,3%": {
+     "min": 1.95,
+     "max": 1.95,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 3% max 5%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 5% max 10%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 10% max 15%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 15% max 20%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 20% max 25%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 25% max 30%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 30% max 35%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 35% max 40%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 40% max 45%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da lampante": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da esanolio": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da semi": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "SANSE VERGINI da impianti continui": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Arachide": {
+     "min": 1.83,
+     "max": 1.83,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Soia (*)": {
+     "min": 1.48,
+     "max": 1.48,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Girasole": {
+     "min": 1.48,
+     "max": 1.48,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Mais (*)": {
+     "min": 1.55,
+     "max": 1.55,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Semi vari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Varietà OGLIAROLA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Varietà CORATINA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Altre varietà": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    }
+   }
+  },
+  "2026-11-17": {
+   "url": "https://www.ba.camcom.it/articoli/allegato/2026/11/mer-olio-17.11.2026.pdf",
+   "rows": {
+    "Extra Vergine acidità max 0,4% (*)": {
+     "min": 4.7,
+     "max": 5.1,
+     "unit": "€/kg"
+    },
+    "Extra Vergine acidità max 0,8% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine tracciato ISO22005 acidità max 0,4% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Biologico": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Dop Terra di Bari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Igp": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Vergine acidità max 2% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Lampante acidità base 3% max 5 % (*)": {
+     "min": 2.5,
+     "max": 2.5,
+     "unit": "€/kg"
+    },
+    "Raffinato acidità max 0,3% (*)": {
+     "min": 3.1,
+     "max": 3.1,
+     "unit": "€/kg"
+    },
+    "OLIO DI SANSA DI OLIVA raffinato acidità fino a 0,3%": {
+     "min": 1.95,
+     "max": 1.95,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 3% max 5%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 5% max 10%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 10% max 15%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 15% max 20%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 20% max 25%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 25% max 30%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 30% max 35%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 35% max 40%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 40% max 45%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da lampante": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da esanolio": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da semi": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "SANSE VERGINI da impianti continui": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Arachide": {
+     "min": 1.83,
+     "max": 1.83,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Soia (*)": {
+     "min": 1.48,
+     "max": 1.48,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Girasole": {
+     "min": 1.48,
+     "max": 1.48,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Mais (*)": {
+     "min": 1.55,
+     "max": 1.55,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Semi vari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Varietà OGLIAROLA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Varietà CORATINA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Altre varietà": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    }
+   }
+  },
+  "2026-11-24": {
+   "url": "https://www.ba.camcom.it/articoli/allegato/2026/11/mer-olio-24.11.2026.pdf",
+   "rows": {
+    "Extra Vergine acidità max 0,4% (*)": {
+     "min": 3.7,
+     "max": 4.2,
+     "unit": "€/kg"
+    },
+    "Extra Vergine acidità max 0,8% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine tracciato ISO22005 acidità max 0,4% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Biologico": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Dop Terra di Bari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Igp": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Vergine acidità max 2% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Lampante acidità base 3% max 5 % (*)": {
+     "min": 2.5,
+     "max": 2.5,
+     "unit": "€/kg"
+    },
+    "Raffinato acidità max 0,3% (*)": {
+     "min": 3.05,
+     "max": 3.05,
+     "unit": "€/kg"
+    },
+    "OLIO DI SANSA DI OLIVA raffinato acidità fino a 0,3%": {
+     "min": 1.95,
+     "max": 1.95,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 3% max 5%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 5% max 10%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 10% max 15%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 15% max 20%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 20% max 25%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 25% max 30%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 30% max 35%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 35% max 40%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 40% max 45%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da lampante": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da esanolio": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da semi": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "SANSE VERGINI da impianti continui": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Arachide": {
+     "min": 1.87,
+     "max": 1.87,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Soia (*)": {
+     "min": 1.5,
+     "max": 1.5,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Girasole": {
+     "min": 1.54,
+     "max": 1.54,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Mais (*)": {
+     "min": 1.55,
+     "max": 1.55,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – di Semi vari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Varietà OGLIAROLA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Varietà CORATINA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Altre varietà": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    }
+   }
+  }
+ },
+ "last_check": "2026-12-01T09:33+01:00"
+}
