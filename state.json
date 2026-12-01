@@ -1,11 +1,11 @@
 {
- "offset": 73016658,
+ "offset": 73016659,
  "chats": {
   "338622956": {
    "freq": "settimanale",
    "active": true,
    "watch": null,
-   "last_sent": "2026-11-24"
+   "last_sent": "2026-12-01"
   }
  },
  "listings": {
@@ -1928,7 +1928,167 @@
      "unit": "€/q.le"
     }
    }
+  },
+  "2026-12-01": {
+   "url": "https://www.ba.camcom.it/articoli/allegato/2026/12/mer-olio-01.12.2026.pdf",
+   "rows": {
+    "Extra Vergine acidità max 0,4% (*)": {
+     "min": 3.8,
+     "max": 4.2,
+     "unit": "€/kg"
+    },
+    "Extra Vergine acidità max 0,8% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine tracciato ISO22005 acidità max 0,4% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Biologico": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Dop Terra di Bari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Extra Vergine Igp": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Vergine acidità max 2% (*)": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Lampante acidità base 3% max 5 % (*)": {
+     "min": 2.5,
+     "max": 2.5,
+     "unit": "€/kg"
+    },
+    "Raffinato acidità max 0,3% (*)": {
+     "min": 3.05,
+     "max": 3.05,
+     "unit": "€/kg"
+    },
+    "OLIO DI SANSA DI OLIVA raffinato acidità fino a 0,3%": {
+     "min": 1.95,
+     "max": 1.95,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 3% max 5%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 5% max 10%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 10% max 15%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 15% max 20%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 20% max 25%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 25% max 30%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 30% max 35%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 35% max 40%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLIO GREZZO DI SANSA DI OLIVA estratto con solvente (esano) – acidità base 40% max 45%": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da lampante": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da esanolio": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "OLI ACIDI DI RAFFINAZIONE (OLEINE) – da semi": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "SANSE VERGINI da impianti continui": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Olio di semi – di Arachide": {
+     "min": 1.87,
+     "max": 1.87,
+     "unit": "€/kg"
+    },
+    "Olio di semi – di Soia (*)": {
+     "min": 1.5,
+     "max": 1.5,
+     "unit": "€/kg"
+    },
+    "Olio di semi – di Girasole": {
+     "min": 1.54,
+     "max": 1.54,
+     "unit": "€/kg"
+    },
+    "Olio di semi – di Mais (*)": {
+     "min": 1.55,
+     "max": 1.55,
+     "unit": "€/kg"
+    },
+    "Olio di semi – di Semi vari": {
+     "min": null,
+     "max": null,
+     "unit": "€/kg"
+    },
+    "Varietà OGLIAROLA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Varietà CORATINA": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    },
+    "Altre varietà": {
+     "min": null,
+     "max": null,
+     "unit": "€/q.le"
+    }
+   }
   }
  },
- "last_check": "2026-12-01T09:33+01:00"
+ "last_check": "2026-12-01T18:27+01:00"
 }
