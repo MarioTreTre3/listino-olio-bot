@@ -12,10 +12,10 @@ Gira gratis su GitHub Actions: niente server, niente PC acceso.
 |---|---|
 | `/start` | iscrizione (frequenza predefinita: settimanale) |
 | `/settimanale` / `/mensile` | sceglie ogni quanto ricevere il listino |
-| `/ultimo` | ultima rilevazione con le variazioni |
+| `/ultimo` | ultima rilevazione con le variazioni e il PDF ufficiale |
 | `/storico` (o `/storico 20`) | andamento delle voci seguite |
 | `/voci` | tutte le voci del listino, numerate |
-| `/segui N` | aggiunge o toglie la voce N da quelle seguite |
+| `/segui 3` | segue la voce n. 3 dell'elenco `/voci` (se già seguita, la toglie) |
 | `/stop` | sospende gli invii |
 
 Voci seguite all'inizio: tutte le "Extra Vergine" e le olive Coratina.

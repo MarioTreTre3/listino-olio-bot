@@ -238,6 +238,29 @@ def send(chat_id, text: str):
         tg("sendMessage", chat_id=chat_id, text=text[i:i + 3900], parse_mode="HTML",
            disable_web_page_preview=True)
 
+def send_pdf(chat_id, url: str, d: str):
+    """Allega il PDF ufficiale del listino."""
+    name = url.rsplit("/", 1)[-1]
+    caption = f"📄 Listino ufficiale del {fmt_date(d)}"
+    try:
+        r = requests.get(url, headers=HTTP, timeout=60)
+        r.raise_for_status()
+        resp = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendDocument",
+                             data={"chat_id": chat_id, "caption": caption},
+                             files={"document": (name, r.content, "application/pdf")}, timeout=60)
+        if resp.json().get("ok"):
+            return
+        print(f"sendDocument errore: {resp.text[:200]}")
+    except Exception as e:
+        print(f"PDF non inviato ({url}): {e}")
+    # piano B: Telegram scarica il file da solo
+    tg("sendDocument", chat_id=chat_id, document=url, caption=caption)
+
+
+def send_report(state: dict, cid, chat: dict, d: str, monthly: bool = False):
+    send(cid, report(state, chat, d, monthly))
+    send_pdf(cid, state["listings"][d]["url"], d)
+
 # --------------------------------------------------------------------------
 # Messaggi
 # --------------------------------------------------------------------------
@@ -312,7 +335,6 @@ def report(state: dict, chat: dict, d: str, monthly: bool = False) -> str:
         lines.append(f"• <b>{esc(label)}</b>: {price}{delta}")
     if nq:
         lines.append(f"\n<i>Non quotate: {'; '.join(nq)}</i>")
-    lines += ["", f'<a href="{cur["url"]}">📄 PDF ufficiale</a>']
     return "\n".join(lines)
 
 
@@ -323,7 +345,7 @@ HELP = """🫒 <b>Bot listino olio – Borsa Merci di Bari</b>
 /ultimo – mostra l'ultima rilevazione
 /storico – andamento delle voci che segui
 /voci – elenco delle voci con il numero
-/segui N – aggiungi o togli la voce N
+/segui 3 – segui la voce n. 3 dell'elenco /voci (se la segui già, la togli)
 /stop – non ricevere più messaggi
 /aiuto – questo messaggio
 
@@ -398,7 +420,10 @@ def handle_command(state: dict, cid: str, text: str) -> None:
         chat["active"] = False
         send(cid, "Iscrizione sospesa. Scrivi /start per riattivarla.")
     elif cmd == "/ultimo":
-        send(cid, report(state, chat, latest) if latest else "Nessuna rilevazione ancora disponibile.")
+        if latest:
+            send_report(state, cid, chat, latest)
+        else:
+            send(cid, "Nessuna rilevazione ancora disponibile.")
     elif cmd == "/storico":
         n = int(arg) if arg.strip().isdigit() else 10
         send(cid, history_text(state, chat, min(n, 52)))
@@ -440,12 +465,12 @@ def notify(state: dict) -> None:
         if last and last >= latest:
             continue
         if chat["freq"] == "settimanale":
-            send(cid, report(state, chat, latest))
+            send_report(state, cid, chat, latest)
             chat["last_sent"] = latest
         elif chat["freq"] == "mensile":
             # primo listino di un nuovo mese -> riepilogo
             if last is None or latest[:7] > last[:7]:
-                send(cid, report(state, chat, latest, monthly=True))
+                send_report(state, cid, chat, latest, monthly=True)
                 chat["last_sent"] = latest
 
 # --------------------------------------------------------------------------
