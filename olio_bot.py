@@ -361,7 +361,10 @@ def voci_text(state: dict, chat: dict) -> str:
 
 def handle_updates(state: dict) -> None:
     data = tg("getUpdates", offset=state.get("offset", 0), timeout=0)
-    print(f"Messaggi ricevuti: {len(data.get('result', []))}")
+    print(f"Messaggi ricevuti: {len(data.get('result', []))} (ok={data.get('ok')})")
+    if not data.get("result"):
+        wh = tg("getWebhookInfo").get("result", {})
+        print(f"Webhook: {wh.get('url') or 'nessuno'}, in attesa: {wh.get('pending_update_count')}")
     for upd in data.get("result", []):
         state["offset"] = upd["update_id"] + 1
         msg = upd.get("message") or upd.get("edited_message")
