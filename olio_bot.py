@@ -361,6 +361,7 @@ def voci_text(state: dict, chat: dict) -> str:
 
 def handle_updates(state: dict) -> None:
     data = tg("getUpdates", offset=state.get("offset", 0), timeout=0)
+    print(f"Messaggi ricevuti: {len(data.get('result', []))}")
     for upd in data.get("result", []):
         state["offset"] = upd["update_id"] + 1
         msg = upd.get("message") or upd.get("edited_message")
@@ -462,6 +463,8 @@ def main() -> None:
     if not TOKEN:
         sys.exit("Manca la variabile TELEGRAM_TOKEN")
     state = load_state()
+    me = tg("getMe").get("result", {})
+    print(f"Bot: @{me.get('username')}")
     update_listings(state, force=args.force)
     handle_updates(state)
     notify(state)
