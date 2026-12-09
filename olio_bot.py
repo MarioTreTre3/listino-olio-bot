@@ -226,8 +226,12 @@ def update_listings(state: dict, force: bool = False) -> list[str]:
 
 def tg(method: str, **params):
     wait = params.get("timeout", 0) + 30
-    r = requests.post(f"https://api.telegram.org/bot{TOKEN}/{method}", json=params, timeout=wait)
-    data = r.json()
+    try:
+        r = requests.post(f"https://api.telegram.org/bot{TOKEN}/{method}", json=params, timeout=wait)
+        data = r.json()
+    except (requests.RequestException, ValueError) as e:  # rete instabile: riprova al giro dopo
+        print(f"Telegram {method} non raggiungibile: {e}")
+        return {"ok": False}
     if not data.get("ok"):
         print(f"Telegram {method} errore: {data}")
     return data
@@ -530,9 +534,13 @@ def main() -> None:
     state = load_state()
     me = tg("getMe").get("result", {})
     print(f"Bot: @{me.get('username')}")
-    update_listings(state, force=args.force)
-    handle_updates(state)
-    notify(state)
+    for step in (lambda: update_listings(state, force=args.force),
+                 lambda: handle_updates(state),
+                 lambda: notify(state)):
+        try:
+            step()
+        except Exception as e:  # un errore di rete non deve far fallire tutto il giro
+            print(f"Errore (riprovo al prossimo giro): {e}")
     save_state(state)
 
 
